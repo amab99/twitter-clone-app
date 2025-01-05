@@ -13,10 +13,10 @@ const dev = process.env.NODE_ENV !== "prodcution"; // Indicates if the environme
  */
 exports.COOKIE_OPTIONS = {
   httpOnly: true,
-  secure: true,
+  secure: false,
   signed: true,
   maxAge: parseInt(process.env.REFRESH_TOKEN_EXPIRY, 10) * 1000,
-  sameSite: "none",
+  sameSite: "Strict",
 };
 
 /**
